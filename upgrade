@@ -1,0 +1,9 @@
+#!/bin/bash
+#  upgrade é update
+sudo apt update && sudo apt upgrade -y
+
+# autoremove
+sudo autoremove -y
+
+# clean
+apt clean

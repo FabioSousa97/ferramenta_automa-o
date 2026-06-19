@@ -1,0 +1,6 @@
+#!/bin/bash
+echo Desligando em 5 minutos a maquina.
+
+shutdown +5
+
+echo vai embora... 
